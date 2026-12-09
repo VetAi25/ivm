@@ -483,7 +483,7 @@ async function fetchData(force){
   els.refreshBtn.disabled = true; els.refreshBtn.textContent = 'Оновлення…';
 
   const ctrl = new AbortController();
-  const t = setTimeout(()=>ctrl.abort(), 15000);
+  const t = setTimeout(()=>ctrl.abort(), 45000);
   try{
     // Будуємо URL з параметрами користувача
 const u = new URL(WEBHOOK_URL);
